@@ -1,0 +1,9 @@
+*
+!lib
+!lib/**
+!public
+!public/**
+!views
+!views/**
+!*.mjs
+!package.json

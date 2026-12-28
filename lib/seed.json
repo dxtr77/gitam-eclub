@@ -1,0 +1,145 @@
+{
+  "settings": {
+    "headline": "Big ideas.",
+    "accent": "Bold moves.",
+    "intro": "GITAM’s student-led community for aspiring founders, curious minds and people who love to build.",
+    "hero": "/assets/stage.webp",
+    "hero2": "/assets/club3.webp",
+    "hero3": "/assets/club2.webp",
+    "about": "What’s one thing you’d change on campus? That question can become your first customer interview, a prototype or even a company.\n\nWe bring students from across GITAM Visakhapatnam together to test ideas, find teammates and learn from founders. You can join with a half-formed idea or just a little curiosity.",
+    "aboutPhoto": "/assets/club1.webp",
+    "campus": "GITAM Visakhapatnam",
+    "instagram": "https://www.instagram.com/entrepreneursclub_gitam/",
+    "recruitment": "Coming soon",
+    "recruitText": "Choose a department that interests you and tell us what you’d like to work on. The committee follows up by email."
+  },
+  "events": [
+    {
+      "title": "Pitch Night",
+      "slug": "pitch-night",
+      "category": "Competition",
+      "date": "2027-01-02",
+      "time": "17:00",
+      "place": "Seminar hall",
+      "image": "/assets/club0.webp",
+      "description": "Take the mic for three minutes. Pitch an idea to fellow students, hear their questions and find someone to help you test it.",
+      "minutes": "120",
+      "sample": true,
+      "featured": true
+    },
+    {
+      "title": "Build Your First Prototype",
+      "slug": "prototype",
+      "category": "Workshop",
+      "date": "2027-01-09",
+      "time": "14:00",
+      "place": "Innovation lab",
+      "image": "/assets/club2.webp",
+      "description": "Bring a laptop and an idea. Work in pairs to build a clickable prototype and try it with another team.",
+      "minutes": "120",
+      "sample": true,
+      "featured": false
+    },
+    {
+      "title": "Founder Conversations",
+      "slug": "founder-conversations",
+      "category": "Talk",
+      "date": "2027-01-16",
+      "time": "16:00",
+      "place": "Main auditorium",
+      "image": "/assets/club3.webp",
+      "description": "Bring a question about how to find your first customers.",
+      "minutes": "120",
+      "sample": true,
+      "featured": false
+    },
+    {
+      "title": "First Pitch Friday",
+      "slug": "first-pitch",
+      "category": "Competition",
+      "date": "2026-12-12",
+      "time": "17:00",
+      "place": "Seminar hall",
+      "image": "/assets/club0.webp",
+      "description": "Student teams tried out their pitches and collected feedback from peers.",
+      "minutes": "120",
+      "sample": true,
+      "featured": false
+    }
+  ],
+  "notices": [],
+  "initiatives": [
+    {
+      "title": "Idea lab",
+      "text": "Bring a problem you’ve noticed. Sketch a solution with a small group and leave with three questions to ask potential users.",
+      "image": "/assets/club2.webp"
+    },
+    {
+      "title": "Founder talks",
+      "text": "Hear how founders got their first sale, made their first hire and handled setbacks.",
+      "image": "/assets/club3.webp"
+    },
+    {
+      "title": "Pitch nights",
+      "text": "Take three minutes to explain the problem, your solution and what you need next.",
+      "image": "/assets/club0.webp"
+    },
+    {
+      "title": "Build workshops",
+      "text": "Practise pricing a product or designing a landing page with a teammate.",
+      "image": "/assets/club1.webp"
+    }
+  ],
+  "team": [],
+  "gallery": [
+    {
+      "title": "On the pitch stage",
+      "album": "Talks",
+      "illustration": true,
+      "image": "/assets/stage.webp"
+    },
+    {
+      "title": "Founder panel",
+      "album": "Talks",
+      "illustration": true,
+      "image": "/assets/club3.webp"
+    },
+    {
+      "title": "Prototype workshop",
+      "album": "Workshops",
+      "illustration": true,
+      "image": "/assets/club2.webp"
+    },
+    {
+      "title": "Student spotlight",
+      "album": "Talks",
+      "illustration": true,
+      "image": "/assets/club0.webp"
+    },
+    {
+      "title": "Club community",
+      "album": "Community",
+      "illustration": true,
+      "image": "/assets/club1.webp"
+    }
+  ],
+  "highlights": [],
+  "startups": [],
+  "posts": [],
+  "links": [],
+  "faqs": [
+    {
+      "title": "Do I need a startup to get involved?",
+      "text": "No. You can bring a question, practise a skill or find a team. Check Join the club for recruitment updates."
+    },
+    {
+      "title": "How do I register for an event?",
+      "text": "Open Events, choose a session and check its eligibility, deadline and registration link. Some forms may require a GITAM email."
+    },
+    {
+      "title": "Can I speak at a workshop or partner with the club?",
+      "text": "Yes. Choose Partnerships or Speaking at an event on the Contact tab and describe your idea."
+    }
+  ],
+  "members": []
+}

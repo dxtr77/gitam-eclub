@@ -1,0 +1,15 @@
+services:
+  club:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3080:3080"
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "3080"
+      SITE_URL: "${SITE_URL:-http://localhost:3080}"
+      TRUST_PROXY: "${TRUST_PROXY:-0}"
+    volumes:
+      - club_data:/app/data
+volumes:
+  club_data:

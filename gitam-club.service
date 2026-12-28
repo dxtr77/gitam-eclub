@@ -1,0 +1,19 @@
+[Unit]
+Description=GITAM Entrepreneurs Club website
+After=network.target
+
+[Service]
+Type=simple
+User=gitam-club
+WorkingDirectory=/opt/gitam-club
+ExecStart=/usr/bin/node /opt/gitam-club/server.mjs
+Restart=on-failure
+RestartSec=4
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=/opt/gitam-club/data
+
+[Install]
+WantedBy=multi-user.target
